@@ -1,5 +1,7 @@
+
 THcoin Core Manifesto – Digital Store of Value for the Future
 
+THcoin A fixed-supply digital asset. No promise. No profit. No control.
 
 บทนำ
 
@@ -42,6 +44,15 @@ THcoin:
 
 ไม่ผูกกับสินทรัพย์ใดในโลกจริง
 
+
+“What THcoin is NOT”
+THcoin is not an investment
+
+THcoin does not guarantee returns
+
+THcoin does not accept funds
+
+THcoin has no central authority
 
 
 มูลค่าของ THcoin
@@ -148,3 +159,6 @@ THcoin จะยัง:
 ตรวจสอบได้
 
 และคงอยู่บน Blockchain
+
+“THcoin is an experiment.
+Time is the only judge.”
